@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple E-Commerce Frontend</title>
+  <link rel="stylesheet" href="style16.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">ShopEase 🛍️</div>
+  <input type="text" placeholder="Search products..." id="searchInput">
+  <div class="cart">🛒 <span id="cartCount">0</span></div>
+</header>
+
+<main>
+  <section class="products-container" id="productsContainer"></section>
+</main>
+
+<!-- Product Modal -->
+<div id="productModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <img id="modalImg" src="" alt="Product">
+    <h2 id="modalTitle"></h2>
+    <p id="modalPrice"></p>
+    <p id="modalDesc"></p>
+    <button id="modalAddCart">Add to Cart</button>
+  </div>
+</div>
+
+<script src="script16.js"></script>
+</body>
+</html>
